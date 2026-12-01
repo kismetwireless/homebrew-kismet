@@ -3,7 +3,7 @@
 # Install with `brew install --HEAD userspace-wifi-git`, or add `--with-sdr` for usbsdr,
 # the SoapySDR module and the GNU Radio block
 
-class UserspaceWifi < Formula
+class UserspaceWifiGit < Formula
   desc "Linux USB Wi-Fi drivers running in userspace on libusb"
   homepage "https://github.com/kismetwireless/userspace-wifi"
   license "GPL-2.0-or-later"
